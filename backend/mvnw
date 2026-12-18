@@ -1,0 +1,3 @@
+#!/bin/sh
+# Lightweight Maven launcher. Uses system Maven; install Maven if unavailable.
+exec mvn "$@"
